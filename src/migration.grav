@@ -2,8 +2,8 @@
 // totals and maxima; <prefix>values: the latest value per key), as a
 // migration for `migrate`; DatabasePulseStore.createTables() makes the same.
 import "std"
-import "grav-db"
-import "grav-orbit"
+import { Connection } from "grav-db"
+import { Blueprint, DB, Migration, Schema } from "grav-orbit"
 use db.*
 use orbit.*
 

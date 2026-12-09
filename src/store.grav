@@ -4,7 +4,7 @@
 // adds to an in-memory buffer; the buffer goes to the store in one batch every
 // few seconds, so watching a busy app costs almost nothing per request.
 import "std"
-import "grav-db"
+import { Connection, Pool, Row } from "grav-db"
 import "migration.grav"
 use db.*
 
